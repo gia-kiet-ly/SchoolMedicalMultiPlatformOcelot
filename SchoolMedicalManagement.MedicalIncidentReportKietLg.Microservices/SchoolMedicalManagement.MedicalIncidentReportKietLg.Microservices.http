@@ -1,0 +1,6 @@
+@SchoolMedicalManagement.MedicalIncidentReportKietLg.Microservices_HostAddress = http://localhost:5098
+
+GET {{SchoolMedicalManagement.MedicalIncidentReportKietLg.Microservices_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
